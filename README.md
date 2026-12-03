@@ -1,7 +1,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="kitbox — 493 tools across 27 categories in one HTML file" width="100%">
+  <img src="assets/readme/card.svg" alt="kitbox — 493 tools across 27 categories in one HTML file — no install, no account, no server, works offline." width="100%">
 </p>
 <!-- visual:end -->
 ![Screenshot](docs/shot.png)
