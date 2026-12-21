@@ -36,16 +36,6 @@ sub{color:var(--soft)}
 hr{border:none;border-top:1px solid var(--line);margin:34px 0}
 footer{border-top:1px solid rgba(255,255,255,.08);padding:20px 22px;color:#6f7787;font-size:12.5px;text-align:center}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
-
-/* ---- a11y: category tags carry white labels on bright hues ----------------
-   White on #9fcb1b is 1.9:1, on #e6a400 2.17:1, on #f4483d 3.6:1, on #2f86eb
-   3.66:1. No single ink serves every hue either: near-black reads 8.7:1 on one and
-   3.2:1 on another. A scrim keeps each hue recognisable and puts every one of them
-   on the same side of the line for a white label. */
-.tag{color:#ffffff!important;
-     background-image:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4))!important}
-.backbtn{color:#f8d7e6!important}          /* 3.19 -> 10.4 on #0e121a */
-.btn.ghost{color:#c9ccd6!important}        /* 2.83 -> 11.2 on #0b0e14 */
 </style>
 </head>
 <body>
@@ -55,6 +45,11 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:20px 22px;color:#6f778
   <a class="cta" href="../kitbox.html">Open the app →</a>
 </div>
 <main>
+<!-- visual:start -->
+<p align="center">
+  <img src="../assets/readme/card.svg" alt="kitbox: 493 tools across 27 categories in one HTML file - no install, no account, no server, works offline." width="100%">
+</p>
+<!-- visual:end -->
 <p><img alt="Screenshot" src="shot.png" /></p>
 <div align="center">
 
@@ -94,7 +89,7 @@ No install, no build step, no dependencies, no account — and no network call, 
 <p align="center"><sub>One search box over 493 tools. Pinned and recent tools appear above the categories once you have used it for a day.</sub></p>
 
 <hr />
-<p><strong>Live demo:</strong> <a href="https://drsamonline.github.io/kitbox/">drsamonline.github.io/kitbox</a> — the same single file, served over https. A fixed URL, <a href="https://drsamonline.github.io/kitbox/latest/">/latest/</a>, always serves the current build. Download it from a <a href="https://github.com/drsamonline/kitbox/releases">release</a> and it works with the network off.</p>
+<p><strong>Live demo:</strong> <a href="https://drsamonline.github.io/kitbox/">drsamonline.github.io/kitbox</a> — the same single file, served over https. A fixed URL, <a href="https://drsamonline.github.io/kitbox/latest/">/latest/</a>, always serves the current build. Download it from a <a href="../../../releases">release</a> and it works with the network off.</p>
 <h2>What it is</h2>
 <table>
 <thead>
